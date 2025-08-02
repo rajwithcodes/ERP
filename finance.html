@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Finance - ABC Construction ERP</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      display: flex;
+      height: 100vh;
+      background-color: #f4f6f8;
+    }
+
+    /* Sidebar */
+    .sidebar {
+      width: 220px;
+      background-color: #004080;
+      color: white;
+      padding: 20px;
+    }
+
+    .sidebar h2 {
+      margin-bottom: 30px;
+      font-size: 20px;
+    }
+
+    .sidebar a {
+      display: block;
+      color: white;
+      text-decoration: none;
+      margin: 15px 0;
+      transition: background 0.2s;
+      padding: 8px;
+      border-radius: 4px;
+    }
+
+    .sidebar a:hover {
+      background-color: #0059b3;
+    }
+
+    /* Main content */
+    .main {
+      flex-grow: 1;
+      padding: 30px;
+    }
+
+    .header {
+      font-size: 24px;
+      margin-bottom: 25px;
+      color: #004080;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    .card h3 {
+      color: #555;
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      font-size: 20px;
+      color: #004080;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="sidebar">
+    <h2>🏗️ ABC ERP</h2>
+    <a href="dashboard.html">Dashboard</a>
+    <a href="projects.html">Projects</a>
+    <a href="staff.html">Staff</a>
+    <a href="inventory.html">Inventory</a>
+    <a href="finance.html"><strong>Finance</strong></a>
+    <a href="index.html" onclick="logout()">Logout</a>
+  </div>
+
+  <div class="main">
+    <div class="header">Finance Overview</div>
+
+    <div class="cards">
+      <div class="card">
+        <h3>Total Revenue</h3>
+        <p>₹12,00,000</p>
+      </div>
+
+      <div class="card">
+        <h3>Total Expenses</h3>
+        <p>₹6,50,000</p>
+      </div>
+
+      <div class="card">
+        <h3>Net Profit</h3>
+        <p>₹5,50,000</p>
+      </div>
+
+      <div class="card">
+        <h3>Pending Invoices</h3>
+        <p>₹1,20,000</p>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function logout() {
+      localStorage.removeItem("isLoggedIn");
+    }
+
+    // Restrict access if not logged in
+    if (localStorage.getItem("isLoggedIn") !== "true") {
+      window.location.href = "login.html";
+    }
+  </script>
+
+</body>
+</html>

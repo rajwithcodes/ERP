@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>ERP Dashboard - ABC Construction</title>
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+    <script>
+  if (localStorage.getItem("isLoggedIn") !== "true") {
+    window.location.href = "login.html";
+  }
+</script>
+
+
+  <!-- Header Section -->
+  <header>
+    <h1>🏗️ ABC Construction ERP</h1>
+    <nav>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="projects.html">Projects</a>
+      <a href="staff.html">Staff</a>
+      <a href="inventory.html">Inventory</a>
+      <a href="finance.html">Finance</a>
+      <a href="login.html" class="logout">Logout</a>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    <section class="welcome">
+      <h2>Welcome, Sir 👷</h2>
+      <p>Here’s an overview of current operations:</p>
+    </section>
+
+    <section class="stats">
+      <div class="card">
+        <h3>12</h3>
+        <p>Total Projects</p>
+      </div>
+      <div class="card">
+        <h3>5</h3>
+        <p>Ongoing Projects</p>
+      </div>
+      <div class="card">
+        <h3>6</h3>
+        <p>Completed Projects</p>
+      </div>
+      <div class="card">
+        <h3>1</h3>
+        <p>Delayed Projects</p>
+      </div>
+    </section>
+
+    <section class="quick-actions">
+      <h3>Quick Actions</h3>
+      <button onclick="location.href='add-project.html'">➕ Add New Project</button>
+      <button onclick="location.href='staff.html'">👷 View Staff</button>
+      <button onclick="location.href='finance.html'">💰 Track Expenses</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 ABC Construction Pvt. Ltd.</p>
+  </footer>
+
+</body>
+</html>

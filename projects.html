@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Projects - ERP System</title>
+  <link rel="stylesheet" href="projects.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>🏗️ ABC Construction ERP</h1>
+    <nav>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="projects.html">Projects</a>
+      <a href="staff.html">Staff</a>
+      <a href="inventory.html">Inventory</a>
+      <a href="finance.html">Finance</a>
+      <a href="login.html" class="logout">Logout</a>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    <section class="page-header">
+      <h2>📋 All Projects</h2>
+      <button onclick="location.href='add-project.html'">➕ Add New Project</button>
+    </section>
+
+    <section class="table-section">
+      <table>
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Project Name</th>
+            <th>Location</th>
+            <th>Status</th>
+            <th>Start Date</th>
+            <th>Deadline</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>1</td>
+            <td>City Mall</td>
+            <td>Noida</td>
+            <td class="ongoing">Ongoing</td>
+            <td>2025-01-10</td>
+            <td>2025-09-30</td>
+            <td><button>View</button></td>
+          </tr>
+          <tr>
+            <td>2</td>
+            <td>Sky Heights</td>
+            <td>Banglore</td>
+            <td class="completed">Completed</td>
+            <td>2024-03-15</td>
+            <td>2025-03-01</td>
+            <td><button>View</button></td>
+          </tr>
+          <tr>
+            <td>3</td>
+            <td>Metro Line Phase 1</td>
+            <td>Chennai</td>
+            <td class="delayed">Delayed</td>
+            <td>2024-06-01</td>
+            <td>2025-06-30</td>
+            <td><button>View</button></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 ABC Construction Pvt. Ltd.</p>
+  </footer>
+
+</body>
+</html>

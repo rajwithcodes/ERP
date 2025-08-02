@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Inventory - ERP System</title>
+  <link rel="stylesheet" href="inventory.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>🏗️ ABC Construction ERP</h1>
+    <nav>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="projects.html">Projects</a>
+      <a href="staff.html">Staff</a>
+      <a href="inventory.html">Inventory</a>
+      <a href="finance.html">Finance</a>
+      <a href="login.html" class="logout">Logout</a>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    <section class="page-header">
+      <h2>🏢 Inventory</h2>
+      <button onclick="location.href='add-inventory.html'">➕ Add Material</button>
+    </section>
+
+    <section class="table-section">
+      <table>
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Material</th>
+            <th>Quantity</th>
+            <th>Unit</th>
+            <th>Status</th>
+            <th>Location</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>1</td>
+            <td>Cement</td>
+            <td>300</td>
+            <td>Bags</td>
+            <td class="available">Available</td>
+            <td>Noida</td>
+            <td><button>View</button></td>
+          </tr>
+          <tr>
+            <td>2</td>
+            <td>Steel Rods</td>
+            <td>120</td>
+            <td>Pieces</td>
+            <td class="low">Low Stock</td>
+            <td>Banglore</td>
+            <td><button>View</button></td>
+          </tr>
+          <tr>
+            <td>3</td>
+            <td>Bricks</td>
+            <td>5000</td>
+            <td>Pieces</td>
+            <td class="available">Available</td>
+            <td>Chennai</td>
+            <td><button>View</button></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 ABC Construction Pvt. Ltd.</p>
+  </footer>
+
+</body>
+</html>
